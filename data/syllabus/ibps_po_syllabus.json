@@ -1,0 +1,13 @@
+{
+  "exam": "IBPS PO",
+  "sections": {
+    "General / Economy / Banking Awareness": {
+      "topics": [
+        "Banking Terms", "RBI", "Monetary Policy", "Financial Awareness",
+        "Current Affairs", "Government Schemes", "Budget", "Economic Survey",
+        "International Organizations", "Digital Banking", "UPI", "NPCI",
+        "Bank Mergers", "Insurance", "Capital Market", "Financial Institutions"
+      ]
+    }
+  }
+}

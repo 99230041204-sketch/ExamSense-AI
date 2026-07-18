@@ -1,0 +1,43 @@
+{
+  "exam": "UPSC CSE",
+  "sections": {
+    "History": {
+      "topics": ["Ancient India", "Medieval India", "Modern India", "Freedom Struggle", "Art & Culture"]
+    },
+    "Geography": {
+      "topics": ["Indian Geography", "World Geography", "Physical Geography", "Human Geography", "Economic Geography", "Disaster Geography"]
+    },
+    "Polity": {
+      "topics": [
+        "Constitution", "Parliament", "Judiciary", "Fundamental Rights",
+        "Directive Principles", "Federalism", "Election", "Local Government",
+        "Constitutional Bodies", "Governance", "Social Justice", "Executive", "NGOs", "SHGs"
+      ]
+    },
+    "Economy": {
+      "topics": [
+        "Economic Development", "Inflation", "Budget", "Banking", "Fiscal Policy",
+        "Monetary Policy", "Poverty", "Employment", "Inclusive Growth", "External Sector",
+        "Indian Economy", "Agriculture", "Infrastructure"
+      ]
+    },
+    "Environment": {
+      "topics": ["Ecology", "Biodiversity", "Climate Change", "Protected Areas", "Environmental Organizations", "Conservation", "Disaster Management"]
+    },
+    "Science and Technology": {
+      "topics": ["Space", "Biotechnology", "AI", "Robotics", "Nanotechnology", "Nuclear Technology", "Recent Scientific Developments", "Cyber Security"]
+    },
+    "International Relations": {
+      "topics": ["India and Neighbours", "International Organizations", "Current Affairs International"]
+    },
+    "Current Affairs": {
+      "topics": ["National", "International", "Reports", "Indices", "Government Schemes", "Sports", "Awards", "Books"]
+    },
+    "Internal Security": {
+      "topics": ["Internal Security", "Cyber Security", "Money Laundering", "Border Management"]
+    },
+    "Ethics": {
+      "topics": ["Ethics", "Integrity", "Aptitude", "Emotional Intelligence", "Attitude", "Civil Service Values", "Probity", "Governance Ethics"]
+    }
+  }
+}

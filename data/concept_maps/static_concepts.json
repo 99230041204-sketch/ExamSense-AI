@@ -1,0 +1,365 @@
+{
+  "Governance": {
+    "definition": "The process by which decisions are made and implemented (or not implemented) by government institutions, covering policy-making, public administration, and accountability mechanisms.",
+    "key_facts": [
+      "Good governance is typically measured by participation, transparency, accountability, rule of law, and responsiveness",
+      "India's governance structure follows a federal system with distribution of powers between Centre and States (Union List, State List, Concurrent List)",
+      "E-governance initiatives (like Digital India) aim to improve service delivery and reduce corruption",
+      "The Right to Information Act (2005) is a key governance/transparency tool"
+    ],
+    "related_concepts": ["Constitution", "Local Government", "Executive"]
+  },
+  "Government Schemes": {
+    "definition": "Programs launched by the central or state government to achieve specific socio-economic objectives (poverty alleviation, healthcare, employment, financial inclusion, etc.)",
+    "key_facts": [
+      "Major categories include: welfare schemes (Ayushman Bharat, PM Kisan), employment schemes (MGNREGA), financial inclusion (Jan Dhan Yojana), and infrastructure (PM Gati Shakti)",
+      "Schemes are typically funded either fully by the Centre (Central Sector Schemes) or jointly with states (Centrally Sponsored Schemes)",
+      "NITI Aayog plays a role in scheme design and monitoring, replacing the earlier Planning Commission",
+      "Direct Benefit Transfer (DBT) is used to reduce leakage in scheme fund disbursal"
+    ],
+    "related_concepts": ["Governance", "Budget", "Employment"]
+  },
+  "Current Affairs - International": {
+    "definition": "News and developments relating to relations, events, and agreements between India and other countries, or global events with international significance.",
+    "key_facts": [
+      "Key India-related international frameworks include SAARC, BRICS, G20, and the Quad",
+      "India's foreign policy has historically emphasized non-alignment, now often termed 'strategic autonomy'",
+      "Bilateral summits and joint statements are common sources of current-affairs questions",
+      "India is a member of the UN Security Council on a rotating non-permanent basis, and has long advocated for permanent membership"
+    ],
+    "related_concepts": ["International Relations", "Governance"]
+  },
+  "Current Affairs - National": {
+    "definition": "Significant domestic events, government actions, and developments within India relevant for general awareness sections of exams.",
+    "key_facts": [
+      "Includes government announcements, policy changes, court rulings, and major domestic incidents",
+      "Often tested through 'which ministry/body announced X' or 'when did X happen' style questions",
+      "PIB (Press Information Bureau) is the official source for verified government announcements"
+    ],
+    "related_concepts": ["Governance", "Government Schemes"]
+  },
+  "Awards and Honours": {
+    "definition": "Recognitions given by government bodies, institutions, or international organizations for achievement in various fields (arts, science, public service, sports, etc.)",
+    "key_facts": [
+      "India's highest civilian awards, in descending order: Bharat Ratna, Padma Vibhushan, Padma Bhushan, Padma Shri",
+      "Gallantry awards include Param Vir Chakra (highest, for extraordinary valor) and Ashoka Chakra (peacetime equivalent)",
+      "National Film Awards, Jnanpith Award (literature), and Arjuna Award (sports) are other notable categories",
+      "International awards commonly tested include the Nobel Prizes and their categories"
+    ],
+    "related_concepts": ["Current Affairs - National"]
+  },
+  "Banking": {
+    "definition": "The system of financial institutions that accept deposits and extend credit, regulated primarily by the Reserve Bank of India (RBI) in India's context.",
+    "key_facts": [
+      "India's banking system includes public sector banks, private banks, regional rural banks, and cooperative banks",
+      "RBI is the central regulatory authority, responsible for monetary policy, currency issuance, and banking supervision",
+      "Key banking reforms include bank nationalization (1969, 1980) and more recent bank mergers to strengthen public sector banks",
+      "Non-Banking Financial Companies (NBFCs) provide banking-like services but aren't full banks"
+    ],
+    "related_concepts": ["RBI", "Monetary Policy", "UPI"]
+  },
+  "Monetary Policy": {
+    "definition": "The process by which a central bank controls the money supply and interest rates to manage inflation, employment, and economic growth.",
+    "key_facts": [
+      "In India, monetary policy is set by the RBI's Monetary Policy Committee (MPC), a 6-member body",
+      "Key tools: Repo Rate (rate at which RBI lends to banks), Reverse Repo Rate, Cash Reserve Ratio (CRR), Statutory Liquidity Ratio (SLR)",
+      "The RBI has an inflation target framework, typically aiming to keep retail inflation within a specified band (historically around 4%, +/-2%)",
+      "Monetary policy is reviewed periodically (bi-monthly) and announced with a policy statement"
+    ],
+    "related_concepts": ["RBI", "Banking", "Inflation"]
+  },
+  "Ecology": {
+    "definition": "The branch of biology dealing with the relationships between living organisms and their environment, including ecosystems, food chains, and biodiversity.",
+    "key_facts": [
+      "Key concepts: ecosystem, food chain/web, biodiversity hotspots, keystone species",
+      "India is home to 4 biodiversity hotspots: Himalaya, Indo-Burma, Western Ghats-Sri Lanka, Sundaland",
+      "Protected area categories in India include National Parks, Wildlife Sanctuaries, Biosphere Reserves, and Ramsar Sites (wetlands of international importance)",
+      "The Ramsar Convention (1971, signed in Ramsar, Iran) is the key international treaty for wetland conservation"
+    ],
+    "related_concepts": ["Climate Change", "Conservation", "Environment"]
+  },
+  "AI (Artificial Intelligence)": {
+    "definition": "The field of computer science focused on building systems that can perform tasks typically requiring human intelligence (learning, reasoning, problem-solving).",
+    "key_facts": [
+      "India's National AI Strategy is spearheaded by NITI Aayog under the '#AIforAll' vision",
+      "Key applications tested in exams: AI in governance, healthcare, agriculture, and defence",
+      "Related terms: Machine Learning (subset of AI), Deep Learning, Natural Language Processing",
+      "Government initiatives like IndiaAI Mission focus on building AI infrastructure and skilling"
+    ],
+    "related_concepts": ["Science and Technology"]
+  },
+  "RBI": {
+    "definition": "Reserve Bank of India — India's central bank, established in 1935, responsible for monetary policy, currency issuance, and regulating the banking/financial system.",
+    "key_facts": [
+      "Headquartered in Mumbai, RBI was nationalized in 1949",
+      "Key functions: monetary authority, issuer of currency, banker to the government, banker's bank, regulator of banking system",
+      "RBI publishes the Financial Stability Report and Monetary Policy Report periodically",
+      "The RBI Governor is appointed by the Government of India for a term (typically 3 years, renewable)"
+    ],
+    "related_concepts": ["Banking", "Monetary Policy"]
+  },
+  "Parliament": {
+    "definition": "India's supreme legislative body, consisting of the President, the Lok Sabha (House of the People), and the Rajya Sabha (Council of States).",
+    "key_facts": [
+      "Lok Sabha members are directly elected; maximum strength is 552 (currently 543 elected seats)",
+      "Rajya Sabha is a permanent body (not dissolved), with members elected by state legislatures; 1/3 retire every 2 years",
+      "Key parliamentary processes: Bills (Ordinary, Money, Constitutional Amendment), Question Hour, Zero Hour",
+      "A Bill becomes an Act after passing both houses and receiving Presidential assent"
+    ],
+    "related_concepts": ["Constitution", "Governance", "Election"]
+  },
+  "Election": {
+    "definition": "The process of selecting representatives to legislative bodies, conducted in India by the Election Commission of India (ECI), an independent constitutional body.",
+    "key_facts": [
+      "ECI conducts elections to Parliament, State Legislatures, and the offices of President/Vice-President",
+      "India uses the First-Past-The-Post (FPTP) system for most elections",
+      "Key election-related terms: Model Code of Conduct, EVM (Electronic Voting Machine), VVPAT, delimitation",
+      "Election Commission consists of a Chief Election Commissioner and other Election Commissioners"
+    ],
+    "related_concepts": ["Parliament", "Constitution", "Governance"]
+  },
+  "Sports": {
+    "definition": "Current affairs relating to sporting events, tournaments, achievements, and sports administration.",
+    "key_facts": [
+      "Major international events tested: Olympics, Commonwealth Games, Asian Games, various World Cups",
+      "Key Indian sports bodies: BCCI (cricket), AIFF (football), IOA (Indian Olympic Association)",
+      "Sports awards: Khel Ratna (highest), Arjuna Award, Dronacharya Award (coaching)"
+    ],
+    "related_concepts": ["Awards and Honours"]
+  },
+  "Disaster Management": {
+    "definition": "The organization and management of resources/responsibilities for dealing with humanitarian aspects of emergencies, particularly natural or man-made disasters.",
+    "key_facts": [
+      "India's Disaster Management Act, 2005 established the National Disaster Management Authority (NDMA), chaired by the Prime Minister",
+      "NDRF (National Disaster Response Force) is the specialized force for disaster response",
+      "Key disaster types tested: floods, cyclones, earthquakes, droughts — often with specific state/regional context",
+      "The disaster management cycle includes: mitigation, preparedness, response, recovery"
+    ],
+    "related_concepts": ["Ecology", "Climate Change"]
+  },
+  "Budget": {
+    "definition": "The annual financial statement presented by the government, detailing estimated receipts and expenditures for the coming fiscal year (April-March in India).",
+    "key_facts": [
+      "Presented by the Finance Minister, typically on February 1st",
+      "Divided into Revenue Budget (day-to-day receipts/expenses) and Capital Budget (asset creation/long-term investments)",
+      "Key terms: Fiscal Deficit (excess of expenditure over revenue), Revenue Deficit, Primary Deficit",
+      "The Economic Survey is presented a day before the Budget, outlining the state of the economy"
+    ],
+    "related_concepts": ["Economy and Finance", "GDP"]
+  },
+  "Agriculture": {
+    "definition": "The sector encompassing farming, crop production, livestock, and allied activities — a major part of India's economy and employment.",
+    "key_facts": [
+      "Agriculture and allied sectors employ a large share of India's workforce, though contributing a smaller share to GDP",
+      "Key government schemes: PM-KISAN (income support), PM Fasal Bima Yojana (crop insurance), Soil Health Card",
+      "Green Revolution (1960s-70s) significantly boosted foodgrain production, especially wheat and rice",
+      "MSP (Minimum Support Price) is a key price-support mechanism for select crops"
+    ],
+    "related_concepts": ["Economy and Finance", "Government Schemes"]
+  },
+  "Space": {
+    "definition": "India's space program and related developments, led primarily by ISRO (Indian Space Research Organisation).",
+    "key_facts": [
+      "ISRO was established in 1969, headquartered in Bengaluru",
+      "Key missions: Chandrayaan (Moon), Mangalyaan/Mars Orbiter Mission, Gaganyaan (planned human spaceflight), Aditya-L1 (Sun observation)",
+      "India's space launch vehicles include PSLV and GSLV",
+      "NewSpace India Limited (NSIL) and IN-SPACe support commercialization and private sector participation in space"
+    ],
+    "related_concepts": ["Science and Technology", "AI (Artificial Intelligence)"]
+  },
+  "GDP": {
+    "definition": "Gross Domestic Product — the total monetary value of all finished goods and services produced within a country's borders in a specific time period.",
+    "key_facts": [
+      "India calculates GDP using both factor cost and market price methods; the base year is periodically revised",
+      "GDP growth rate is a key indicator tracked quarterly by the National Statistical Office (NSO)",
+      "Related concepts: GNP (Gross National Product), Per Capita Income, Nominal vs Real GDP",
+      "India has been among the fastest-growing major economies in recent years"
+    ],
+    "related_concepts": ["Economy and Finance", "Budget", "Inflation"]
+  },
+  "Infrastructure": {
+    "definition": "The basic physical systems of a country — transport, energy, water, communication — that support economic activity.",
+    "key_facts": [
+      "Key initiatives: PM Gati Shakti (multi-modal connectivity), Bharatmala (roads), Sagarmala (ports)",
+      "Infrastructure financing often involves models like PPP (Public-Private Partnership), BOT (Build-Operate-Transfer), and HAM (Hybrid Annuity Model)",
+      "National Infrastructure Pipeline (NIP) outlines large-scale planned infrastructure investment"
+    ],
+    "related_concepts": ["Economy and Finance", "Government Schemes"]
+  },
+  "Biotechnology": {
+    "definition": "The use of biological systems, organisms, or their derivatives to develop products and technologies for specific uses (medicine, agriculture, industry).",
+    "key_facts": [
+      "Key applications: genetically modified (GM) crops, vaccines, biopharmaceuticals",
+      "Department of Biotechnology (DBT) under the Ministry of Science and Technology oversees India's biotech policy",
+      "Bt cotton is a widely-cited example of GM crop adoption in India"
+    ],
+    "related_concepts": ["Science and Technology", "Agriculture"]
+  },
+  "Reports": {
+    "definition": "Official publications by government bodies, international organizations, or research institutions presenting data/analysis on specific themes — a common exam topic (who published, key findings).",
+    "key_facts": [
+      "Frequently-tested reports: Economic Survey (Finance Ministry), Human Development Report (UNDP), Global Hunger Index, World Happiness Report",
+      "Key skill tested: matching report name to publishing organization and key rankings/findings",
+      "India's rank/performance in various global indices is a common current-affairs question type"
+    ],
+    "related_concepts": ["Current Affairs - International", "Current Affairs - National"]
+  },
+  "Conservation": {
+    "definition": "The protection, preservation, and sustainable management of natural resources, wildlife, and ecosystems.",
+    "key_facts": [
+      "Key legal frameworks: Wildlife Protection Act (1972), Forest Conservation Act (1980), Environment Protection Act (1986)",
+      "Project Tiger (1973) and Project Elephant are flagship species conservation programs",
+      "Protected area network includes National Parks, Wildlife Sanctuaries, Tiger Reserves, and Biosphere Reserves"
+    ],
+    "related_concepts": ["Ecology", "Environment", "Climate Change"]
+  },
+  "Constitution": {
+    "definition": "India's supreme legal document, adopted on 26 November 1949 and effective from 26 January 1950, establishing the framework of government and fundamental rights.",
+    "key_facts": [
+      "Drafted by the Constituent Assembly; Dr. B.R. Ambedkar chaired the Drafting Committee",
+      "Key features: Fundamental Rights (Part III), Directive Principles of State Policy (Part IV), Fundamental Duties (Part IVA)",
+      "India has a federal structure with unitary features; described as 'quasi-federal'",
+      "The Constitution has been amended multiple times via Article 368"
+    ],
+    "related_concepts": ["Parliament", "Judiciary", "Governance"]
+  },
+  "Employment": {
+    "definition": "The state of having paid work, and government policy relating to job creation, labor rights, and workforce participation.",
+    "key_facts": [
+      "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act) guarantees 100 days of wage employment per year to rural households",
+      "Key employment indicators: Unemployment Rate, Labour Force Participation Rate (LFPR), tracked via Periodic Labour Force Survey (PLFS)",
+      "Formal vs informal sector employment is a key distinction in India's labor market"
+    ],
+    "related_concepts": ["Economy and Finance", "Government Schemes"]
+  },
+  "Inflation": {
+    "definition": "The rate at which the general level of prices for goods and services rises, reducing purchasing power over time.",
+    "key_facts": [
+      "Measured in India primarily via CPI (Consumer Price Index, retail inflation) and WPI (Wholesale Price Index)",
+      "RBI's inflation targeting framework aims to keep CPI inflation within a specified band",
+      "Causes include demand-pull inflation, cost-push inflation, and built-in inflation",
+      "Core inflation excludes volatile food and fuel prices"
+    ],
+    "related_concepts": ["Monetary Policy", "RBI", "GDP"]
+  },
+  "Judiciary": {
+    "definition": "The system of courts that interprets and applies the law, headed by the Supreme Court of India, with High Courts and subordinate courts below it.",
+    "key_facts": [
+      "Supreme Court of India, established 1950, is the highest court and final court of appeal",
+      "Key doctrines: Judicial Review (power to review laws for constitutionality), Basic Structure Doctrine (from Kesavananda Bharati case, 1973)",
+      "India has an integrated judicial system (unlike the US's dual system)",
+      "Public Interest Litigation (PIL) allows courts to be approached on behalf of public interest"
+    ],
+    "related_concepts": ["Constitution", "Governance"]
+  },
+  "Freedom Struggle": {
+    "definition": "India's movement for independence from British colonial rule, spanning roughly from the mid-19th century to 1947.",
+    "key_facts": [
+      "Key phases: Revolt of 1857, formation of Indian National Congress (1885), Gandhian era (Non-Cooperation, Civil Disobedience, Quit India movements)",
+      "Key events: Jallianwala Bagh massacre (1919), Salt March/Dandi March (1930), Quit India Movement (1942)",
+      "India gained independence on 15 August 1947; partition into India and Pakistan occurred simultaneously"
+    ],
+    "related_concepts": ["History and Culture", "Constitution"]
+  },
+  "Local Government": {
+    "definition": "The third tier of governance in India, comprising rural (Panchayati Raj) and urban (Municipalities) local bodies.",
+    "key_facts": [
+      "73rd Constitutional Amendment (1992) gave constitutional status to Panchayati Raj Institutions (rural)",
+      "74th Constitutional Amendment (1992) did the same for Municipalities (urban)",
+      "Three-tier Panchayati Raj structure: Gram Panchayat (village), Panchayat Samiti (block), Zila Parishad (district)",
+      "1/3rd seats are reserved for women in local government bodies"
+    ],
+    "related_concepts": ["Governance", "Constitution"]
+  },
+  "Money Laundering": {
+    "definition": "The process of making illegally-obtained money appear legitimate, typically by disguising its origin through a series of transactions.",
+    "key_facts": [
+      "Prevention of Money Laundering Act (PMLA), 2002 is India's key legislation on this",
+      "Enforcement Directorate (ED) is the primary agency investigating money laundering cases in India",
+      "Financial Action Task Force (FATF) is the global body setting standards to combat money laundering"
+    ],
+    "related_concepts": ["Internal Security", "Banking"]
+  },
+  "Books": {
+    "definition": "Current-affairs category covering notable book releases, especially by public figures, and their authors — a common exam question type.",
+    "key_facts": [
+      "Common question format: matching a recently-released book title to its author",
+      "Often includes autobiographies/biographies of political figures, or books on policy/economic themes"
+    ],
+    "related_concepts": ["Awards and Honours", "Current Affairs - National"]
+  },
+  "UPI": {
+    "definition": "Unified Payments Interface — a real-time payment system developed by NPCI (National Payments Corporation of India) enabling instant inter-bank transactions via mobile.",
+    "key_facts": [
+      "Launched in 2016 by NPCI",
+      "UPI has become one of the world's largest real-time payment systems by transaction volume",
+      "Related digital payment terms: NEFT, RTGS, IMPS — UPI differs by enabling instant, 24/7 transfers using virtual payment addresses (VPAs)"
+    ],
+    "related_concepts": ["Banking", "RBI"]
+  },
+  "Executive": {
+    "definition": "The branch of government responsible for implementing and enforcing laws, comprising the President, Prime Minister, Council of Ministers, and administrative machinery.",
+    "key_facts": [
+      "India has a parliamentary system: the President is the nominal/constitutional head, the Prime Minister is the real executive head",
+      "Council of Ministers is collectively responsible to the Lok Sabha",
+      "Union Cabinet is the inner, key decision-making body within the Council of Ministers"
+    ],
+    "related_concepts": ["Constitution", "Governance", "Parliament"]
+  },
+  "Climate Change": {
+    "definition": "Long-term shifts in temperature and weather patterns, primarily driven in the modern era by human activities like burning fossil fuels.",
+    "key_facts": [
+      "Key international frameworks: UNFCCC, Kyoto Protocol, Paris Agreement (2015)",
+      "India's commitments include Nationally Determined Contributions (NDCs) under the Paris Agreement",
+      "National Action Plan on Climate Change (NAPCC) includes 8 missions (Solar, Water, Sustainable Agriculture, etc.)",
+      "COP (Conference of Parties) is the annual UN climate summit"
+    ],
+    "related_concepts": ["Ecology", "Environment", "Conservation"]
+  },
+  "History": {
+    "definition": "The study of past events, particularly human affairs, covering ancient, medieval, and modern periods relevant to India and the world.",
+    "key_facts": [
+      "Indian history is commonly divided into Ancient (up to ~1200 CE), Medieval (~1200-1757), and Modern (1757 onwards) periods",
+      "Major sources include archaeological evidence, inscriptions, coins, and literary texts",
+      "Key historiographical debates often concern periodization and interpretation of sources"
+    ],
+    "related_concepts": ["Freedom Struggle", "Constitution"]
+  },
+  "Geography": {
+    "definition": "The study of physical features of the Earth, its atmosphere, and human activity as it relates to these, including Indian and world geography.",
+    "key_facts": [
+      "Physical geography covers landforms, climate, rivers, and natural resources",
+      "India's geography spans the Himalayas, the Indo-Gangetic plains, the peninsular plateau, and coastal regions",
+      "Human geography examines population distribution, urbanization, and resource use"
+    ],
+    "related_concepts": ["Environment and Ecology", "Climate Change"]
+  },
+  "Science": {
+    "definition": "Systematic study of the physical and natural world through observation and experiment, covering physics, chemistry, biology, and related fields.",
+    "key_facts": [
+      "Government science policy in India is coordinated through the Ministry of Science and Technology and its departments (DST, DBT, DSIR)",
+      "Major Indian science institutions include CSIR, ISRO, and DRDO",
+      "Recent focus areas include AI, biotechnology, space technology, and renewable energy"
+    ],
+    "related_concepts": ["AI (Artificial Intelligence)", "Space", "Biotechnology"]
+  },
+  "Environment": {
+    "definition": "The surroundings or conditions in which an organism lives, and the broader study of how human activity interacts with natural systems.",
+    "key_facts": [
+      "Key environmental legislation in India includes the Environment Protection Act (1986), Water Act (1974), and Air Act (1981)",
+      "The Ministry of Environment, Forest and Climate Change (MoEFCC) is the primary regulatory body",
+      "Environmental Impact Assessment (EIA) is required before approving major projects"
+    ],
+    "related_concepts": ["Ecology", "Conservation", "Climate Change"]
+  },
+  "Internal Security": {
+    "definition": "Measures and policies aimed at maintaining law, order, and national stability within a country's own borders.",
+    "key_facts": [
+      "Key internal security challenges in India include left-wing extremism, insurgency in border states, and terrorism",
+      "Central Armed Police Forces (CRPF, BSF, CISF, etc.) support internal security alongside state police",
+      "The National Investigation Agency (NIA) handles terrorism-related and other specified offences"
+    ],
+    "related_concepts": ["Defence and Security", "Money Laundering"]
+  }
+  
+}

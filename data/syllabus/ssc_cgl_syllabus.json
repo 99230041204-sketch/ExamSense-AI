@@ -1,0 +1,26 @@
+{
+  "exam": "SSC CGL",
+  "sections": {
+    "History": {
+      "topics": ["Ancient India", "Medieval India", "Modern India", "Freedom Struggle"]
+    },
+    "Geography": {
+      "topics": ["Physical Geography", "Indian Geography", "World Geography"]
+    },
+    "Polity": {
+      "topics": ["Constitution", "Parliament", "Judiciary", "Fundamental Rights", "DPSP", "Local Government"]
+    },
+    "Economy": {
+      "topics": ["Banking", "Inflation", "Budget", "Taxation", "GDP", "Economic Reforms"]
+    },
+    "Science": {
+      "topics": ["Physics", "Chemistry", "Biology"]
+    },
+    "Environment": {
+      "topics": ["Ecology", "Biodiversity", "Climate Change"]
+    },
+    "Current Affairs": {
+      "topics": ["National", "International", "Sports", "Awards", "Books", "Government Schemes", "Important Days", "Reports"]
+    }
+  }
+}
